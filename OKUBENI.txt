@@ -1,0 +1,24 @@
+PIXEL FIGHTER - GERCEK WINDOWS UYGULAMASI (EXE) YAPMA
+
+Bu klasor, oyunu kendi penceresi olan gercek bir Windows uygulamasina ceviren projedir.
+Oyunun yanina kendi pencere motoru (Electron) konur; Edge/Chrome gerekmez.
+Ucretsiz GitHub bunu senin yerine derler. Bilgisayarina bir sey kurman gerekmez.
+
+ADIMLAR
+1) github.com adresinde ucretsiz hesap ac.
+2) Sag ustteki "+" -> "New repository". Ad: pixel-fighter, "Public" sec, "Create repository".
+3) Acilan sayfada "uploading an existing file" baglantisina tikla.
+   Bu klasordeki HER SEYI (".github" klasoru dahil) sayfaya surukle -> alttan "Commit changes".
+   * ".github" klasoru yuklenmezse: "Add file" -> "Create new file", ad kutusuna
+     .github/workflows/build.yml yaz, build.yml.txt dosyasinin icerigini yapistirip "Commit changes" de.
+4) Ustteki "Actions" sekmesine gir. "Windows uygulamasi olustur" calisir (yaklasik 5 dakika).
+   Yesil tik olunca ona tikla, asagidaki "Artifacts" bolumunden "PixelFighter-Windows" dosyasini indir.
+5) Inen zip'in icinde iki dosya var:
+   - PixelFighter-Kurulum.exe     : kurulum yapar (masaustu ve Baslat menusu kisayolu, yonetici izni gerekmez)
+   - PixelFighter-Tasinabilir.exe : kurulum gerektirmez, cift tiklayinca acilir
+
+NOT
+- Windows "bilgisayarinizi korudu" derse: "Ek bilgi" -> "Yine de calistir". (Program imzali degil.)
+- Okul/is bilgisayarlari imzasiz exe'leri engelleyebilir; bu durumda bilgisayar yoneticisi izin vermelidir.
+- Windows 10 veya 11 gerekir.
+- Tam ekran: F11. Kontroller oyunun icindeki "KONTROLLER" ekraninda.
